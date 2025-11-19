@@ -1,0 +1,5 @@
+{
+  "name": "Zen Gomoku (Five-in-a-Row)",
+  "description": "A beautiful, responsive Gomoku game featuring a Zen-style wooden board and an intelligent AI opponent powered by Google Gemini.",
+  "requestFramePermissions": []
+}
